@@ -48,7 +48,7 @@ scripts/medium_fix.py /path/to/draft.md --in-place
 
 ## Medium-Safe Rules
 
-- Do not leave local image links like `/Users/...` or `file://...` in final Markdown.
+- Do not leave local image links that point to local filesystem paths in final Markdown.
 - Prefer uploaded PNG/JPG/WebP images in Medium editor.
 - Keep captions as plain text directly under images.
 - Do not assume authenticated Medium edit pages can be accessed programmatically.
